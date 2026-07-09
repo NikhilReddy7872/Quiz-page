@@ -55,15 +55,6 @@ No additional installation or dependencies are required.
 5. After answering all questions, your final score is displayed.
 6. Click **Play Again** to restart the quiz.
 
-## Preview
-
-Add screenshots of your application here.
-
-```
-screenshots/home.png
-screenshots/result.png
-```
-
 ##  Future Improvements
 
 * Timer for each question
